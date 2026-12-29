@@ -2,6 +2,10 @@
 
 A machine learning team project for the **Introduction to Machine Learning** course at **Düzce University, Computer Engineering** (Fall 2026).
 
+🌐 **Project website:** https://iskburcin.github.io/extra-trees-wine-quality/
+ · [▶ Web slides](https://iskburcin.github.io/extra-trees-wine-quality/slides.html) (arrow keys, `F` for full screen)
+ · [📓 Notebook preview](https://iskburcin.github.io/extra-trees-wine-quality/notebook.html)
+
 Our team was given **Extra Trees (Extremely Randomized Trees)**, model #9 on the course list. The project has two goals:
 
 1. **Teach the model:** explain what Extra Trees is, how it chooses its splits at random, and how its hyperparameters change its behaviour.
@@ -60,6 +64,7 @@ Random Forest reached almost the same CV score (F1 0.562 vs. 0.566), but Extra T
 ├── ExtraTrees_WineQuality.ipynb   # main project notebook (all outputs included)
 ├── demo/demo.ipynb                # 3-minute classroom demo on scikit-learn's wine data
 ├── data/                          # dataset (original + combined CSV)
+├── docs/                          # GitHub Pages site (landing page, web slides, notebook HTML)
 ├── figs/                          # figures saved by the notebook
 ├── requirements.txt
 └── README.md
