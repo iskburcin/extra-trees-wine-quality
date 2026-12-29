@@ -11,8 +11,8 @@ Our team was given **Extra Trees (Extremely Randomized Trees)**, model #9 on the
 
 | Member | Part in the presentation |
 |---|---|
-| **Burçin Işık** | Introduction: decision trees, ensembles, why randomness helps |
-| **Pelin Güler Yılmaz** | The algorithm, a worked example by hand, hyperparameters |
+| **Pelin Güler Yılmaz** | Introduction: decision trees, ensembles, why randomness helps |
+| **Burçin Işık** | The algorithm, a worked example by hand, hyperparameters |
 | **Yağmur Yılmaz** | Strengths and weaknesses, applications, demo, project results |
 
 ## About the model
