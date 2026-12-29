@@ -1,0 +1,20 @@
+# Private course deliverables (report, slides, speech notes, submission package)
+secret/
+*.pdf
+*.rar
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
